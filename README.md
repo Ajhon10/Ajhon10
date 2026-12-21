@@ -6,27 +6,35 @@ I'm a full-stack developer building web and mobile tools for public services, Wi
 
 ## GitHub dashboard
 
-<img src="https://ajhon10.github.io/Ajhon10/dashboard.png" width="620" alt="Public repository totals, repositories pushed in the last 30 days, and a chart of primary languages">
+**[Explore the interactive dashboard ↗](https://ajhon10.github.io/Ajhon10/)** · [See recently pushed projects](https://ajhon10.github.io/Ajhon10/?recent=1#repositories)
 
-Counts exclude forks and this profile repository. [Read the dashboard as text](https://ajhon10.github.io/Ajhon10/)
+Filter my public repositories by language and see which projects I’ve pushed to in the past 30 days.
 
 ## Selected projects
 
-### [MuniAlert](https://github.com/Ajhon10/MuniAlert)
+<details open>
+<summary><strong>MuniAlert</strong> · Municipal hazard reporting</summary>
 
-Municipal hazard reporting for citizens, local officials, and emergency responders. Built with Vue, Capacitor, Laravel, and MySQL.
+Web and Android tools that connect citizens, local officials, and emergency responders. Built with Vue, Capacitor, Laravel, and MySQL.
 
-### [FableSplice Studio](https://github.com/Ajhon10/FableSplice)
+[View MuniAlert on GitHub](https://github.com/Ajhon10/MuniAlert)
+
+</details>
+
+<details>
+<summary><strong>FableSplice Studio</strong> · Offline story-to-video</summary>
 
 An offline-first Windows prototype for turning stories into videos with locally generated media, narration, and timed captions. Built with Python and FastAPI.
 
-### [StepSignal](https://github.com/Ajhon10/StepSignal)
+[View FableSplice on GitHub](https://github.com/Ajhon10/FableSplice)
+
+</details>
+
+<details>
+<summary><strong>StepSignal</strong> · Windows audio equalizer</summary>
 
 A Windows stereo equalizer with sound profiles, wind-rumble reduction, and peak control. Built with C# and .NET.
 
-<details>
-<summary>See StepSignal’s interface</summary>
-
-![StepSignal showing the Footsteps preset, equalizer curve, and stereo playback controls](https://raw.githubusercontent.com/Ajhon10/StepSignal/main/docs/stepsignal.png)
+[View StepSignal on GitHub](https://github.com/Ajhon10/StepSignal) · [See the interface](https://github.com/Ajhon10/StepSignal/blob/main/docs/stepsignal.png)
 
 </details>

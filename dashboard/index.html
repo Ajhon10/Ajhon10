@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Jhon Lisley Jeresano’s public GitHub repositories by language and recent activity.">
+  <title>GitHub dashboard · Jhon Lisley Jeresano</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="frame site-nav" aria-label="Profile links">
+      <a class="profile-link" href="https://github.com/Ajhon10">Ajhon10 on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://my-portfolio.itsajhon.workers.dev/">Portfolio <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-labelledby="dashboard-title">
+      <div class="hero-heading">
+        <div>
+          <h1 id="dashboard-title">GitHub <em>dashboard</em></h1>
+          <p>Explore Jhon Lisley Jeresano’s public repositories.</p>
+        </div>
+        <p class="snapshot">Updated <time datetime="$updated_date">$updated_label</time></p>
+      </div>
+      <dl class="stats">
+        <div><dt>Public projects</dt><dd>$total</dd></div>
+        <div><dt>Pushed in 30 days</dt><dd>$recent_count</dd></div>
+        <div><dt>Primary languages</dt><dd>$language_count</dd></div>
+      </dl>
+    </section>
+
+    <div class="explorer">
+      <section class="panel language-panel" aria-labelledby="language-heading">
+        <h2 id="language-heading">Languages</h2>
+        <p id="filter-hint" class="filter-hint" hidden>Choose a language to filter the list.</p>
+        <button id="clear-language" class="clear-language" type="button" aria-pressed="true" aria-controls="repository-list" hidden>All languages</button>
+        <ul class="language-list" aria-label="Repository count by primary language">
+          $languages
+        </ul>
+        <a class="results-link" href="#repositories">Jump to repositories <span aria-hidden="true">↓</span></a>
+      </section>
+      <section class="panel repo-panel" id="repositories" aria-labelledby="repo-heading">
+        <div class="repo-heading">
+          <h2 id="repo-heading">Repositories</h2>
+          <p id="result-count" role="status">$total projects</p>
+        </div>
+        <div id="controls" class="controls" hidden>
+          <label class="recent-control"><input id="recent-only" type="checkbox"> Pushed in 30 days</label>
+          <label class="sort-control">Sort
+            <select id="sort-repos">
+              <option value="recent">Recently pushed</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+        </div>
+        <p id="empty-results" class="empty" $empty_state>No repositories match this view.</p>
+        <ul id="repository-list" class="repository-list">
+          $repositories
+        </ul>
+      </section>
+    </div>
+    <footer class="footer">Counts exclude forks and the profile repository. Language uses GitHub’s primary language for each project.</footer>
+  </main>
+</body>
+</html>

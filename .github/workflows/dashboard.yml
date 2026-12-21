@@ -24,10 +24,7 @@ jobs:
       - name: Build dashboard from public repository metadata
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          python3 -m venv .venv
-          .venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: -r scripts/requirements.txt
-          .venv/bin/python scripts/build_dashboard.py
+        run: python3 scripts/build_dashboard.py
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
