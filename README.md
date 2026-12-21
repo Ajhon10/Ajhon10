@@ -6,9 +6,9 @@ I'm a full-stack developer building web and mobile tools for public services, Wi
 
 ## GitHub dashboard
 
-[![Public repository totals, repositories pushed in the last 30 days, and a chart of primary languages](https://ajhon10.github.io/Ajhon10/dashboard.png)](https://ajhon10.github.io/Ajhon10/)
+<img src="https://ajhon10.github.io/Ajhon10/dashboard.png" width="620" alt="Public repository totals, repositories pushed in the last 30 days, and a chart of primary languages">
 
-[Read the dashboard as text](https://ajhon10.github.io/Ajhon10/)
+Counts exclude forks and this profile repository. [Read the dashboard as text](https://ajhon10.github.io/Ajhon10/)
 
 ## Selected projects
 
